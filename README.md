@@ -79,13 +79,16 @@ Not on Meetup, Eventbrite or Songkick. SAWk will never find this one for you.
 
 </details>
 
-<!-- ❄
-  24 Dec, 21:16
+
+<details><summary>❄</summary>
+
+<img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:16
   event    one sleigh, low pass, your roof
   doors    chimney
   price    free
-  score    0.99, "you rated quiet nights 5 of 5"
-  result   not added: no url to read it on
--->
+  score    0.99, &quot;you rated quiet nights 5 of 5&quot;
+  result   not added: no url to read it on">
+
+</details>
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
