@@ -66,19 +66,6 @@ Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
 | [docs/SOURCES.md](docs/SOURCES.md) | Event sources and the daily ingest |
 | [docs/LOCO.md](docs/LOCO.md) | Loco integration |
 
-<details>
-<summary>⌖</summary>
-
-**A hare crossing the stubble field** · today 07:12 · free · score 0.97
-
-*You rated two dawn walks 5 of 5. No ticket, no queue, and it ends the moment you reach for your phone.*
-
-<kbd>save</kbd> <kbd>going</kbd> <kbd>hide</kbd>
-
-Not on Meetup, Eventbrite or Songkick. SAWk will never find this one for you.
-
-</details>
-
 
 <details><summary>❄</summary>
 
