@@ -68,6 +68,10 @@ Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:16
   event    one sleigh, low pass, your roof
   doors    chimney
