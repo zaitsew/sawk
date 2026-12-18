@@ -66,8 +66,6 @@ Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
 | [docs/SOURCES.md](docs/SOURCES.md) | Event sources and the daily ingest |
 | [docs/LOCO.md](docs/LOCO.md) | Loco integration |
 
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
-
 ---
 
 ## Easter egg
