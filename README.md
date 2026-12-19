@@ -52,6 +52,10 @@ cd web && npm install && VITE_SAWK_MOCK=1 npm run dev
 
 For a real build, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. For the nightly agent run: `scripts/run-nightly.sh --dry-run` prints what it would do, and `scripts/launchd/` holds the 05:15 job template.
 
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## Status and licence
 
 Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
