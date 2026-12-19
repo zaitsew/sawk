@@ -66,9 +66,8 @@ Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
 | [docs/SOURCES.md](docs/SOURCES.md) | Event sources and the daily ingest |
 | [docs/LOCO.md](docs/LOCO.md) | Loco integration |
 
----
-
-## Easter egg
+<details>
+<summary>🎄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:16
   event    one sleigh, low pass, your roof
@@ -76,6 +75,8 @@ Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
   price    free
   score    0.99, &quot;you rated quiet nights 5 of 5&quot;
   result   not added: no url to read it on">
+
+</details>
 
 ---
 
