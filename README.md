@@ -71,7 +71,7 @@ Alpha, one user. Built in public. Apache-2.0, see [LICENSE](LICENSE).
 | [docs/LOCO.md](docs/LOCO.md) | Loco integration |
 
 <details>
-<summary>🎄 <b>21:16. The best event tonight is not in the feed</b></summary>
+<summary>🎄 <b>Happy Christmas</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:16
   event    one sleigh, low pass, your roof
