@@ -11,16 +11,8 @@ cd "$(dirname "$0")"
 
 case "${1:-}" in
   usage)
-    if [ -z "${SAWK_PROBE_REF:-}" ] || ! command -v teyla >/dev/null 2>&1; then
-      echo "usage_probe=not_configured"; exit 0
-    fi
-    teyla probe-sql "$SAWK_PROBE_REF" "select
-      (select count(*) from sawk.events where starts_at > now()) as upcoming_events,
-      (select count(*) from sawk.feed) as feed_items,
-      (select count(*) from sawk.feedback where at > now() - interval '7 days') as feedback_7d,
-      (select count(*) from sawk.runs where started_at > now() - interval '7 days' and agent <> 'ingest') as agent_runs_7d,
-      (select count(distinct user_id) from sawk.feedback where at > now() - interval '7 days') as active_users_7d"
-    exit 0 ;;
+    # Live counters from Supabase, or usage_probe=not_configured / unreachable with a reason. See scripts/usage.sh.
+    exec scripts/usage.sh ;;
 esac
 
 missing=()
@@ -30,6 +22,7 @@ if [ "${#missing[@]}" -gt 0 ]; then
   echo "MISSING:"; for m in "${missing[@]}"; do echo "  - $m"; done; exit 1
 fi
 
+bash scripts/test-usage.sh || { echo "usage probe test FAILED"; exit 1; }
 deno task test || { echo "deno test FAILED"; exit 1; }
 
 if [ -f web/package.json ]; then
